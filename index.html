@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dark Calculator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <section class="app-container">
+      <div class="calculator-body">
+        <div id="screen-output" class="hidden-scroll"></div>
+
+        <table class="btn-grid">
+          <tr>
+            <td id="btn-all-clear">AC</td>
+            <td id="btn-toggle-sign"><sup>-</sup>/<sub>+</sub></td>
+            <td id="btn-percent">%</td>
+            <td id="btn-delete">C</td>
+          </tr>
+          <tr>
+            <td class="digit">7</td>
+            <td class="digit">8</td>
+            <td class="digit">9</td>
+            <td class="math-op">/</td>
+          </tr>
+          <tr>
+            <td class="digit">4</td>
+            <td class="digit">5</td>
+            <td class="digit">6</td>
+            <td class="math-op">x</td>
+          </tr>
+          <tr>
+            <td class="digit">1</td>
+            <td class="digit">2</td>
+            <td class="digit">3</td>
+            <td class="math-op">-</td>
+          </tr>
+          <tr>
+            <td class="digit">0</td>
+            <td id="btn-dot">.</td>
+            <td class="math-op">+</td>
+            <td id="btn-calc-total">=</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+    <script src="main.js"></script>
+  </body>
+</html>
